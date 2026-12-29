@@ -1,0 +1,5 @@
+{
+  "title": "學習路線",
+  "pages": ["beginner", "elementary", "intermediate", "advanced"],
+  "defaultOpen": true
+}
